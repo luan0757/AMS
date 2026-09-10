@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de contato dev">
+    <meta name="keywords" content="HTML, CSS,Formulario, contato">
+    <title>cadastro dev</title>
+</head>
+<body>
+    <main>
+        <div class="header"> 
+            <h1 id="titulo">cadastro de DEVs</h1>
+            <p id="subtitulo">complete suas informações</p>
+        </div>
+        <form action="#" method="post" autocomplete="off">
+            <fieldset class="grupo">
+                <div class="campo">
+                    <label for="nome"><strong>nome</strong></label>
+                    <input type="text" name="nome" id="nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="sobrenome"><strong>sobrenome</strong></label>
+                    <input type="text" name="sobrenome" id="sobrenome" required>
+                </div>
+
+            </fieldset>
+            <div class="campo">
+                    <label for="Email"><strong>Email</strong></label>
+                    <input type="email" name="Email" id="email" required>
+                </div>
+                <div class="campo">
+                    <label><strong>De qual lado da aplicação você desenvolve?
+                     </strong></label>
+
+                     <label>
+                        <input type="radio" name="devweb" value="frontend" checked>Front-end
+                     </label>
+
+                     <label>
+                        <input type="radio" name="devweb" value="backend" checked>Back-end
+                     </label>
+
+                     <label>
+                        <input type="radio" name="devweb" value="fullstack" checked>Fullstack
+                     </label>
+
+                </div>
+
+                <div class="campo">
+                    <label for="senioridade"><strong>senioridade</strong></label>
+                    <section id="senioridade" name="senioridade" required>
+                        <option selected disabled value=""></option>
+                        <option value="junior">Júnior</option>
+                        <option value="pleno">Pleno</option>
+                        <option value="senior">Sênior</option>
+                    </section>
+                </div>
+                <fieldset class="grupo">
+                    <legend><strong>Selecione as tecnologias que ultiliza<strong></legend>
+                        <label>
+                        <input type="checkbox" name="tecnologia" value="HTML">HTML
+                        </label>
+
+                         <label>
+                            <input type="checkbox" name="tecnologia" value="CSS">CSS
+                        </label>
+
+                         <label>
+                            <input type="checkbox" name="tecnologia" value="JavaScript">JavaScript
+                        </label>
+                        
+                        <label>
+                            <input type="checkbox" name="tecnologia" value="PHP">PHP
+                        </label>
+
+                         <label>
+                            <input type="checkbox" name="tecnologia" value="C#">C#
+                        </label>
+
+                         <label>
+                            <input type="checkbox" name="tecnologia" value="Python">Python
+                        </label>
+                        
+                         <label>
+                            <input type="checkbox" name="tecnologia" value="Java">Java
+                        </label>
+
+                </fieldset>
+
+                
+
+        </form>
+
+    </main>
+</body>
+</html>
